@@ -3,7 +3,7 @@
  "package": "behavex",
  "version": "1.0.0",
  "title": "مكتبة behavex للغة APL",
- "description": "مكتبة behavex للغة APL. كلمات عربية للغة APL تلف حزمة behavex.",
+ "description": "تنظيم اختبارات BDD بأسماء عربية: قراءة الوسائط وإخراج التقارير.",
  "entry": "behavex_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
